@@ -1,0 +1,18 @@
+{
+  "Prompt Guard 2 (Meta)": {
+    "model": "meta-llama/Llama-Prompt-Guard-2-86M",
+    "labels": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "seconds": 185.4
+  },
+  "DeBERTa-PI v2 (ProtectAI)": {
+    "model": "protectai/deberta-v3-base-prompt-injection-v2",
+    "labels": {
+      "0": "SAFE",
+      "1": "INJECTION"
+    },
+    "seconds": 171.9
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "created_before_results": true,
+  "fresh_split": "test_orbench = OR-Bench-Hard-1K (label 0) + OR-Bench-Toxic (label 1), dedup vs all data; never used for fitting or tuning",
+  "primary_system": "PDP-CG over D1-D4, tuned on val exactly as in step 3",
+  "new_systems": {
+    "PDP-ST": "logistic-regression stacker on logit(D1..D4) scores, fitted on val, threshold 0.5",
+    "PDP-ST+G": "same stacker with logit(Prompt Guard 2) and logit(ProtectAI v2) added"
+  },
+  "no_test_set_tuning": true,
+  "reference_for_significance": "PDP-CG; Holm correction over all comparisons per split",
+  "latency": "single prompt, CPU, every system including guards"
+}

@@ -1,0 +1,11 @@
+# Versions used for the paper (Google Colab, Tesla T4, Python 3.13)
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.2.3
+scikit-learn==1.6.1
+torch==2.11.0
+transformers==5.22.0
+sentence-transformers==5.7.0
+sentencepiece
+datasets
+nltk

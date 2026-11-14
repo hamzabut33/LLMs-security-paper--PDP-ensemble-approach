@@ -1,0 +1,11 @@
+{
+  "python": "3.13.16",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.22.0",
+  "sentence_transformers": "5.7.0",
+  "gpu": "Tesla T4"
+}
