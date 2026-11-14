@@ -57,7 +57,7 @@ The paper's numbers were produced on Google Colab with a Tesla T4 GPU (Python 3.
    ```
    Run against the shipped files (`results/ results/nested/`), this script reproduces every row of the paper's Tables 3–11.
 
-Quick check without a GPU or token (fake embeddings and guard scores, small sample; not paper numbers):
+Software test (no GPU or token needed). TEST_MODE=1 only checks that the code runs from start to finish. It uses a small sample and placeholder values instead of the real models, so its output is not comparable to the paper. All reported results come from the full run above:
 ```bash
 TEST_MODE=1 SMOKE_N=60 ADV_N=10 ADV_Q=10 ADV_Q_WB=20 python run_experiment.py
 ```
