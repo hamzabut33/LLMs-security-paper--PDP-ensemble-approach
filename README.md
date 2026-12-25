@@ -110,5 +110,5 @@ Code: MIT (see `LICENSE`). Data: each prompt keeps the licence of its source dat
 
 ```
 H. Alzabut and M. Zarour, "Architecting Robust LLM Security: Decision-Level Ensemble Learning
-in Policy Enforcement Systems," Computers and Electrical Engineering, under review, 2026.
+in Policy Enforcement Systems," Computers and Electrical Engineering, Accepted, 2026.
 ```
