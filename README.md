@@ -1,6 +1,6 @@
 # Decision-Level Ensemble PDP for LLM Prompt-Attack Defence
 
-Code, data and results for the paper **"Architecting Robust LLM Security: Decision-Level Ensemble Learning in Policy Enforcement Systems"** (H. Alzabut and M. Zarour, submitted to *Computers and Electrical Engineering*).
+Code, data and results for the paper **"Architecting Robust LLM Security: Decision-Level Ensemble Learning in Policy Enforcement Systems"** (H. Alzabut and M. Zarour, Accepted in *Computers and Electrical Engineering*).
 
 The policy decision point (PDP) sits between users and an LLM and combines four detectors at the decision level:
 
